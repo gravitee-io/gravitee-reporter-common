@@ -1,3 +1,10 @@
+## [2.0.3](https://github.com/gravitee-io/gravitee-reporter-common/compare/2.0.2...2.0.3) (2026-12-23)
+
+
+### Bug Fixes
+
+* encode every string value of Elasticsearch documents as a JSON string (APIM-16947) ([0c6888a](https://github.com/gravitee-io/gravitee-reporter-common/commit/0c6888afa29d2e998b134b9304c8ebf57cbe8b1f))
+
 ## [2.0.2](https://github.com/gravitee-io/gravitee-reporter-common/compare/2.0.1...2.0.2) (2026-04-29)
 
 
